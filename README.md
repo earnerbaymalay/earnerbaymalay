@@ -16,6 +16,16 @@
 [![Email](https://img.shields.io/badge/earnerbaymalay@proton.me-0a0a0a?style=for-the-badge&logo=protonmail&logoColor=c6f135)](mailto:earnerbaymalay@proton.me)
 [![Views](https://komarev.com/ghpvc/?username=earnerbaymalay&color=c6f135&style=for-the-badge&label=VIEWS)](https://github.com/earnerbaymalay)
 
+<div align="center">
+
+### Featured: Palexus PromptPack Marketplace
+
+Local-first prompt packs: Ed25519-signed, tested against local Ollama models, no cloud lock-in. Free starter packs are public; paid packs are fulfilled securely.
+
+**[Marketplace app](https://github.com/earnerbaymalay/promptpack-marketplace)** &nbsp;·&nbsp; **[Free starter packs and signed index](https://github.com/earnerbaymalay/promptpack-index)**
+
+</div>
+
 <br>
 
 <img src="assets/portrait.svg" alt="ASCII portrait of earnerbaymalay" width="720">
