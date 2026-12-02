@@ -83,9 +83,8 @@
 |---|---|
 | [**cyph3rchat**](https://github.com/earnerbaymalay/cyph3rchat) | End-to-end encrypted communication client |
 | [**shadow-check**](https://github.com/earnerbaymalay/shadow-check) | Passive counter-surveillance detection toolkit |
-| [**meshtouch**](https://github.com/earnerbaymalay/meshtouch) | Encrypted messaging over a hybrid relay network |
+| [**meshrelay**](https://github.com/earnerbaymalay/meshrelay) | Encrypted messaging over a hybrid relay network |
 | [**sherlock-suite**](https://github.com/earnerbaymalay/sherlock-suite) | Defensive OSINT and attack surface management |
-| [**llm-skill-library**](https://github.com/earnerbaymalay/llm-skill-library) | Reusable agent skills for Claude Code and local LLM IDEs |
 | [**standards**](https://github.com/earnerbaymalay/standards) | Unified CyberSecure / Nocta repository, CI/CD, and documentation standards |
 
 Full interactive portfolio on **[earnerbaymalay.github.io](https://earnerbaymalay.github.io/#projects)**.
