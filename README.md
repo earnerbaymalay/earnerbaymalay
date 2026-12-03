@@ -16,6 +16,16 @@
 [![Email](https://img.shields.io/badge/earnerbaymalay@proton.me-0a0a0a?style=for-the-badge&logo=protonmail&logoColor=c6f135)](mailto:earnerbaymalay@proton.me)
 [![Views](https://komarev.com/ghpvc/?username=earnerbaymalay&color=c6f135&style=for-the-badge&label=VIEWS)](https://github.com/earnerbaymalay)
 
+<div align="center">
+
+### Featured: Palexus PromptPack Marketplace
+
+Local-first prompt packs: Ed25519-signed, tested against local Ollama models, no cloud lock-in. Free starter packs are public; paid packs are fulfilled securely.
+
+**[Marketplace app](https://github.com/earnerbaymalay/promptpack-marketplace)** &nbsp;·&nbsp; **[Free starter packs and signed index](https://github.com/earnerbaymalay/promptpack-index)**
+
+</div>
+
 <br>
 
 <img src="assets/portrait.svg" alt="ASCII portrait of earnerbaymalay" width="720">
@@ -83,9 +93,8 @@
 |---|---|
 | [**cyph3rchat**](https://github.com/earnerbaymalay/cyph3rchat) | End-to-end encrypted communication client |
 | [**shadow-check**](https://github.com/earnerbaymalay/shadow-check) | Passive counter-surveillance detection toolkit |
-| [**meshtouch**](https://github.com/earnerbaymalay/meshtouch) | Encrypted messaging over a hybrid relay network |
+| [**meshrelay**](https://github.com/earnerbaymalay/meshrelay) | Encrypted messaging over a hybrid relay network |
 | [**sherlock-suite**](https://github.com/earnerbaymalay/sherlock-suite) | Defensive OSINT and attack surface management |
-| [**llm-skill-library**](https://github.com/earnerbaymalay/llm-skill-library) | Reusable agent skills for Claude Code and local LLM IDEs |
 | [**standards**](https://github.com/earnerbaymalay/standards) | Unified CyberSecure / Nocta repository, CI/CD, and documentation standards |
 
 Full interactive portfolio on **[earnerbaymalay.github.io](https://earnerbaymalay.github.io/#projects)**.
